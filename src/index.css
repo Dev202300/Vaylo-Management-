@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 8%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 8%;
+    --primary: 233 85% 54%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 234 29% 67%;
+    --secondary-foreground: 0 0% 8%;
+    --muted: 0 0% 95%;
+    --muted-foreground: 0 0% 35%;
+    --accent: 232 44% 58%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 82%;
+    --input: 0 0% 82%;
+    --ring: 233 85% 54%;
+    --radius: 0.5rem;
+
+    --vaylo-primary-900: #020253;
+    --vaylo-primary-800: #3b3b82;
+    --vaylo-primary-700: #555590;
+    --vaylo-primary-600: #7f7fa8;
+    --vaylo-primary-500: #9595b7;
+
+    --vaylo-secondary-800: #2539ef;
+    --vaylo-secondary-700: #3f4fef;
+    --vaylo-secondary-600: #5563e8;
+    --vaylo-secondary-500: #6a75e3;
+    --vaylo-secondary-400: #969dda;
+
+    --vaylo-neutral-900: #141414;
+    --vaylo-neutral-800: #2c2b2b;
+    --vaylo-neutral-700: #393939;
+    --vaylo-neutral-600: #404040;
+    --vaylo-neutral-500: #4d4b4b;
+    --vaylo-neutral-400: #979797;
+    --vaylo-neutral-300: #a9a9a9;
+    --vaylo-neutral-200: #d2d2d2;
+    --vaylo-neutral-100: #ffffff;
+  }
+
+  .dark {
+    --background: 0 0% 8%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 16%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 16%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 233 85% 54%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 25%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 25%;
+    --muted-foreground: 0 0% 75%;
+    --accent: 232 44% 58%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 25%;
+    --input: 0 0% 25%;
+    --ring: 233 85% 54%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Manrope", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+}
